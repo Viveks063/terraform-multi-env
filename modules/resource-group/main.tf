@@ -5,5 +5,6 @@ resource "azurerm_resource_group" "this" {
   tags = {
     Environment = var.environment
     ManagedBy   = "Terraform"
+    Project     = "DevOps"
   }
 }
